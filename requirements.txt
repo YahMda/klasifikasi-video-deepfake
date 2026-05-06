@@ -1,0 +1,45 @@
+# ================================================================
+# requirements.txt
+# Proyek: Klasifikasi Video Deepfake Wajah
+# ITB STIKOM Bali — YahMada
+# ================================================================
+# CARA INSTALL (Anaconda Prompt, env aktif):
+#   1. Hapus env lama (opsional jika punya env lain yang masih dipakai)
+#      conda deactivate
+#      conda env remove -n deepfake_env
+#   2. Buat env baru dengan python yang pas
+#      conda create -n deepfake_env python=3.10 -y
+#      conda activate deepfake_env
+#   3. Install library utama
+#      pip install -r requirements.txt
+# ================================================================
+
+# ── Deep Learning ────────────────────────────────────────────────
+tensorflow==2.15.0
+keras==2.15.0
+# protobuf dihapus agar pip memilih versi yang kompatibel (>4.x)
+
+# ── Computer Vision & Deteksi Wajah ─────────────────────────────
+opencv-python-headless==4.8.1.78
+mtcnn==0.1.1
+Pillow==9.5.0
+
+# ── Data Science & Evaluasi ─────────────────────────────────────
+numpy==1.23.5
+scikit-learn==1.3.0
+pandas==2.0.3
+matplotlib==3.7.2
+seaborn==0.12.2
+
+# ── Utilitas ─────────────────────────────────────────────────────
+tqdm==4.66.1
+setuptools<70.0.0
+
+# ── Web Interface ────────────────────────────────────────────────
+# Streamlit 1.28 butuh protobuf >= 3.20
+streamlit==1.28.0
+
+# ── Development ──────────────────────────────────────────────────
+jupyter
+ipykernel
+ipywidgets

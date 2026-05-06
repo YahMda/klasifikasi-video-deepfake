@@ -1,0 +1,46 @@
+# ── Python & Environment ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+bin/
+lib/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.installed.cfg
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+.buildpath
+
+# ── Jupyter Notebook ─────────────────────────────────────────────
+.ipynb_checkpoints/
+.virtual_documents/
+
+# ── Visual Studio Code ───────────────────────────────────────────
+.vscode/
+
+# ── Data & Dataset (Berdasarkan Struktur Anda) ───────────────────
+# Jangan upload dataset mentah atau hasil ekstraksi frame
+# dataset/
+# processed_data/
+
+# ── Models (Berdasarkan Struktur Anda) ───────────────────────────
+# File .h5 biasanya sangat besar (>100MB) dan sebaiknya tidak di GitHub
+models/*.h5
+
+# ── OS / System ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Log & Temporary ──────────────────────────────────────────────
+*.log
+.DS_Store
